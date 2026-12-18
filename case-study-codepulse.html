@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CodePulse | Lam Minh Tung Quan</title>
+  <meta
+    name="description"
+    content="When an AI tool flags a student’s code, a lecturer needs a way to check the claim. I built the review page and the API behind it."
+  />
+  <meta name="theme-color" content="#0a0a0a" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="favicon.jpg" />
+  <script src="https://cdn.jsdelivr.net/npm/animejs@3.2.2/lib/anime.min.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body class="case-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" data-site-header>
+    <nav class="nav-shell" aria-label="Primary navigation">
+      <a class="brand" href="index.html#top" aria-label="Lam Minh Tung Quan home">
+        <span class="brand-mark">TQ.</span>
+        <span class="brand-name">Lam Minh Tung Quan</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <ul class="nav-links" id="site-nav">
+        <li><a href="index.html#top">Index</a></li>
+        <li><a href="index.html#work">Projects</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+      <div class="nav-status" aria-label="Location and local time">
+        <span>HCMC</span>
+        <time id="local-time">UTC+7</time>
+      </div>
+    </nav>
+  </header>
+
+  <main class="case-main" id="main">
+    <div class="container case-nav">
+      <a class="case-back" href="index.html#work">Back to projects</a>
+    </div>
+
+    <section class="case-hero" aria-labelledby="case-title">
+      <div class="container case-hero-grid">
+        <div class="case-hero-copy">
+          <p class="case-kicker">Project 02 / AI-assisted code review</p>
+          <h1 id="case-title">CodePulse</h1>
+          <p class="case-dek">When an AI tool flags a student’s code, a lecturer needs a way to check the claim. I built the review page and the API behind it.</p>
+        </div>
+        <dl class="case-meta" aria-label="Project details">
+          <div>
+            <dt>My role</dt>
+            <dd>Review interface and API</dd>
+          </div>
+          <div>
+            <dt>Project</dt>
+            <dd>Student team demo</dd>
+          </div>
+          <div>
+            <dt>Tools</dt>
+            <dd>React, TypeScript, Node.js, PostgreSQL</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="container case-layout" aria-labelledby="detail-1">
+      <div class="section-label">
+        <span>01</span><p>Review workflow</p>
+      </div>
+      <div class="case-section">
+        <h2 id="detail-1">What did the student run?</h2>
+        <p>A lecturer can open a flagged issue, follow the student’s timeline and inspect the source code for a particular event. The compiler output and execution trace help the lecturer check whether the feedback matches what happened.</p>
+      </div>
+    </section>
+
+    <section class="container case-layout" aria-labelledby="detail-2">
+      <div class="section-label">
+        <span>02</span><p>My contribution</p>
+      </div>
+      <div class="case-section">
+        <h2 id="detail-2">Keeping the evidence together</h2>
+        <p>I connected the React review panel to endpoints for case details and student timelines. I also added tests for the API and the review panel. The lecturer can inspect the evidence and record a reason for dismissing a flag.</p>
+      </div>
+    </section>
+
+    <section class="container case-layout" aria-labelledby="detail-3">
+      <div class="section-label">
+        <span>03</span><p>What I’d test next</p>
+      </div>
+      <div class="case-section">
+        <h2 id="detail-3">Would it help with a whole class?</h2>
+        <p>The demo shows how to review an individual case. I’d like to watch a lecturer use it on a batch of submissions and see which details they look for first. We haven’t measured how much time it would save in a real class.</p>
+      </div>
+    </section>
+
+    <nav class="container case-layout" aria-label="Project links">
+      <div class="section-label"><p>Links</p></div>
+      <div class="case-section case-links">
+        <a class="text-link" href="https://github.com/SPM-Specialized-Project/SPM-frontend/tree/staging" target="_blank" rel="noopener noreferrer">Repository</a>
+        <a class="text-link" href="https://github.com/SPM-Specialized-Project/SPM-frontend/commit/5f899d0c8e99fb3801ec66c923f17e5fd6cd5d7b" target="_blank" rel="noopener noreferrer">My review interface changes</a>
+        <a class="text-link" href="index.html#work">All projects</a>
+      </div>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-shell">
+      <p>Lam Minh Tung Quan / Software Engineer / Ho Chi Minh City</p>
+      <a href="index.html#top">Back to home</a>
+    </div>
+  </footer>
+</body>
+</html>

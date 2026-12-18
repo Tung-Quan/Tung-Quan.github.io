@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>HCMUT Tutor Support System | Case Study</title>
+  <title>HCMUT Tutor Support System | Lam Minh Tung Quan</title>
   <meta
     name="description"
-    content="Frontend engineering case study for Lam Minh Tung Quan's HCMUT Tutor Support System work using React, Tailwind CSS, Material UI, TanStack, Husky, and Git."
+    content="I built pages and navigation for a university tutoring platform, including how the screens load and display data."
   />
   <meta name="theme-color" content="#0a0a0a" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -22,13 +22,13 @@
   <header class="site-header" data-site-header>
     <nav class="nav-shell" aria-label="Primary navigation">
       <a class="brand" href="index.html#top" aria-label="Lam Minh Tung Quan home">
-        <span class="brand-mark">LMTQ</span>
+        <span class="brand-mark">TQ.</span>
         <span class="brand-name">Lam Minh Tung Quan</span>
       </a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
       <ul class="nav-links" id="site-nav">
         <li><a href="index.html#top">Index</a></li>
-        <li><a href="index.html#work">Work</a></li>
+        <li><a href="index.html#work">Projects</a></li>
         <li><a href="index.html#about">About</a></li>
         <li><a href="index.html#contact">Contact</a></li>
       </ul>
@@ -41,166 +41,66 @@
 
   <main class="case-main" id="main">
     <div class="container case-nav">
-      <a class="case-back" href="index.html#work">Back to selected work</a>
+      <a class="case-back" href="index.html#work">Back to projects</a>
     </div>
 
     <section class="case-hero" aria-labelledby="case-title">
       <div class="container case-hero-grid">
         <div class="case-hero-copy">
-          <p class="case-kicker">Project 02 / Frontend Developer</p>
+          <p class="case-kicker">Project 06 / Education</p>
           <h1 id="case-title">HCMUT Tutor Support System</h1>
-          <p class="case-dek">
-            A frontend engineering project focused on reusable interface structure, routing, state and data patterns,
-            maintainability, and code quality automation.
-          </p>
+          <p class="case-dek">I built pages and navigation for a university tutoring platform, including how the screens load and display data.</p>
         </div>
-        <dl class="case-meta" aria-label="Project metadata">
+        <dl class="case-meta" aria-label="Project details">
           <div>
-            <dt>Role</dt>
-            <dd>Frontend Developer</dd>
+            <dt>My role</dt>
+            <dd>Frontend developer</dd>
           </div>
           <div>
-            <dt>Stack</dt>
+            <dt>Project</dt>
+            <dd>University project · 2025</dd>
+          </div>
+          <div>
+            <dt>Tools</dt>
             <dd>React, Tailwind CSS, Material UI, TanStack</dd>
-          </div>
-          <div>
-            <dt>Repository</dt>
-            <dd><a href="https://tinyurl.com/yc8yfbw6" target="_blank" rel="noopener noreferrer">Project repository</a></dd>
           </div>
         </dl>
       </div>
     </section>
 
-    <section class="container case-layout" aria-labelledby="overview">
-      <article class="case-section" id="overview">
-        <p class="case-label">Overview</p>
-        <h2>What the frontend needed to support</h2>
-        <p>
-          The tutor support system required a maintainable React frontend that could organize routes,
-          reusable UI, data access, and interaction states without turning the interface into disconnected
-          one-off screens.
-        </p>
-      </article>
+    <section class="container case-layout" aria-labelledby="detail-1">
+      <div class="section-label">
+        <span>01</span><p>Frontend</p>
+      </div>
+      <div class="case-section">
+        <h2 id="detail-1">Shared layouts for tutor pages</h2>
+        <p>I used React, Tailwind CSS and Material UI to build components that could appear on more than one page. Keeping shared elements in the layout let us change navigation without editing each screen separately.</p>
+      </div>
     </section>
 
-    <section class="container case-layout" aria-labelledby="role">
-      <article class="case-section" id="role">
-        <p class="case-label">My role</p>
-        <h2>Frontend architecture and implementation</h2>
-        <p>
-          I worked as a frontend developer, focusing on component reuse, styling consistency, routing,
-          state/data management patterns, and code quality automation through Git-based workflows.
-        </p>
-      </article>
+    <section class="container case-layout" aria-labelledby="detail-2">
+      <div class="section-label">
+        <span>02</span><p>Data and navigation</p>
+      </div>
+      <div class="case-section">
+        <h2 id="detail-2">Moving between screens</h2>
+        <p>I used TanStack libraries to handle routing and data from the server. I kept page-specific actions near their routes and used Husky hooks to run code checks before committing changes.</p>
+      </div>
     </section>
 
-    <section class="container case-layout" aria-labelledby="architecture">
-      <article class="case-section is-wide" id="architecture">
-        <p class="case-label">System / Architecture</p>
-        <h2>Frontend structure</h2>
-        <div class="case-architecture">
-          <div class="media-titlebar">
-            <strong>Tutor support frontend map</strong>
-            <span>Routes / UI system / data patterns</span>
-          </div>
-          <div class="frontend-canvas">
-            <div class="layer-stack">
-              <div class="layer-group">
-                <h4>Application shell</h4>
-                <div class="layer-row">
-                  <div class="layer-node is-accent">React routes</div>
-                  <div class="layer-node">Layout boundaries</div>
-                </div>
-              </div>
-              <div class="layer-group">
-                <h4>Reusable interface</h4>
-                <div class="layer-row">
-                  <div class="layer-node">Material UI primitives</div>
-                  <div class="layer-node">Tailwind composition</div>
-                </div>
-              </div>
-              <div class="layer-group">
-                <h4>Quality workflow</h4>
-                <div class="layer-row">
-                  <div class="layer-node">Husky hooks</div>
-                  <div class="layer-node">Git review flow</div>
-                </div>
-              </div>
-            </div>
-            <div class="data-panel">
-              <h4>Data and state</h4>
-              <div class="data-node">TanStack data management</div>
-              <div class="data-node">Reusable loading and error states</div>
-              <div class="data-node">Maintainable component boundaries</div>
-            </div>
-          </div>
-        </div>
-      </article>
-    </section>
-
-    <section class="container case-layout" aria-labelledby="challenges">
-      <article class="case-section" id="challenges">
-        <p class="case-label">Engineering challenges</p>
-        <h2>What mattered in the implementation</h2>
-        <ul class="case-list">
-          <li>Keeping page-level screens consistent without making every screen a separate styling island.</li>
-          <li>Separating reusable UI from route-specific logic.</li>
-          <li>Managing data, loading, and error states in predictable patterns.</li>
-          <li>Maintaining code quality through Git hooks and team workflow expectations.</li>
-        </ul>
-      </article>
-    </section>
-
-    <section class="container case-layout" aria-labelledby="decisions">
-      <article class="case-section" id="decisions">
-        <p class="case-label">Key decisions</p>
-        <h2>Frontend choices with reasons</h2>
-        <ul class="decision-list">
-          <li>Reusable UI pieces reduced repeated implementation across tutor support workflows.</li>
-          <li>TanStack patterns kept data fetching behavior closer to the route and interaction needs.</li>
-          <li>Tailwind and Material UI were used together with clear boundaries, so styling remained flexible without abandoning component consistency.</li>
-          <li>Husky hooks added a local quality gate before changes entered shared history.</li>
-        </ul>
-      </article>
-    </section>
-
-    <section class="container case-layout" aria-labelledby="stack">
-      <article class="case-section" id="stack">
-        <p class="case-label">Stack</p>
-        <h2>Technology</h2>
-        <dl class="stack-table">
-          <div>
-            <dt>Frontend</dt>
-            <dd>React, Tailwind CSS, Material UI</dd>
-          </div>
-          <div>
-            <dt>Data / State</dt>
-            <dd>TanStack libraries</dd>
-          </div>
-          <div>
-            <dt>Quality</dt>
-            <dd>Husky, Git workflows</dd>
-          </div>
-        </dl>
-      </article>
-    </section>
-
-    <section class="container case-layout" aria-labelledby="links">
-      <article class="case-section" id="links">
-        <p class="case-label">Links</p>
-        <h2>Open the work</h2>
-        <div class="case-links">
-          <a class="text-link" href="https://tinyurl.com/yc8yfbw6" target="_blank" rel="noopener noreferrer">Repository</a>
-          <a class="text-link" href="index.html#contact">Contact for walkthrough</a>
-        </div>
-      </article>
-    </section>
+    <nav class="container case-layout" aria-label="Project links">
+      <div class="section-label"><p>Links</p></div>
+      <div class="case-section case-links">
+        <a class="text-link" href="https://github.com/Tung-Quan/SOFTWARE-ENGINEER-BTL" target="_blank" rel="noopener noreferrer">Repository</a>
+        <a class="text-link" href="index.html#work">All projects</a>
+      </div>
+    </nav>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-shell">
       <p>Lam Minh Tung Quan / Software Engineer / Ho Chi Minh City</p>
-      <a href="index.html#top">Back to index</a>
+      <a href="index.html#top">Back to home</a>
     </div>
   </footer>
 </body>
